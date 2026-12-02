@@ -1,29 +1,33 @@
-# MereFille
+# MereFille — fenêtres mère et fille en Windows Forms
 
-**Présentation du projet**
+> Exercice de BTS SIO sur les événements et l'instanciation de fenêtres : une fenêtre « mère » pilote une fenêtre « fille » (ouvrir, réduire, premier plan, fermer, supprimer).
 
-Le but est d'élaborer un Windows Forms permettant d'ouvrir une fenêtre, de l'instancier, de la reduire, de la conserver au 1er plan, de la fermer, et de la supprimer.
+![C#](https://img.shields.io/badge/C%23-WinForms-239120?logo=csharp&logoColor=white)
 
->Diagramme de classe
+## Contexte
 
-![alt text](https://github.com/clurgen/MereFille/blob/master/DiagrammeDeClasseMereFille.PNG)
+Travail pratique de **BTS SIO** (avril 2019).
 
->Effectuer ces tâches nous a permis de gérer deux classes (Mere et Fille) et de générer des événements permettant de manipuler un bouton pour chaque fonctionalités.
+## Fonctionnalités
 
-![alt text](https://github.com/clurgen/MereFille/blob/master/MereFilleScreen1.PNG)
-![alt text](https://github.com/clurgen/MereFille/blob/master/FenetreFille.PNG)
+- Un bouton par action sur la fenêtre fille : instancier, réduire, conserver au premier plan, fermer, supprimer.
+- Affichage du nom de la fenêtre mère dans une `MessageBox` ; modification du nom de la fenêtre fille.
+- Diagramme de classes et captures fournis dans le dépôt.
 
-Nous avons également dû concevoir des méthodes et des accesseur afin d'afficher dans une MessageBox le nom de la fenêtre Mere et une autre permettant de pouvoir changer le nom de la fenêtre Fille
+## Notions mises en œuvre
 
-Notion mise en oeuvre:
-  - Gestion de classe
-  - Methodes
-  - Accesseur
-  - Constructeurs
-  - Methodes de bases sur Windows Form
-  - Evenements
-  - Instanciation de fenêtres
-  - Utilisation de composants graphique standards
-  - Héritage
-  
-*Langage C#*
+Classes et constructeurs, méthodes, accesseurs, événements, instanciation de fenêtres, composants graphiques standards, héritage.
+
+## Lancement
+
+Ouvrir dans Visual Studio (Windows), compiler et lancer (`Program.cs`). [À COMPLÉTER : fichier solution absent du dépôt]
+
+## Ce que ce projet m'a appris
+
+- Le fonctionnement événementiel de Windows Forms et la communication entre deux fenêtres.
+
+## Pistes d'amélioration
+
+- Ajouter le fichier de solution/projet pour compiler directement.
+- Intégrer les images dans le README ; ajouter des tests.
+- Dépôt pédagogique : candidat à l'**archivage**.
